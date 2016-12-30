@@ -8,31 +8,32 @@ Full solutions will be provided for a few good example tilings to get users fami
 
 ## Creating a New Tilings Project on the Sage Math Cloud
 
-We should do this step the first week as a group in a computer lab with a projector depending on how many people want to participate. Each individual will need their own account on the [[https://cloud.sagemath.com/|Sage Math Cloud]] and to create a new project called ''WXML Tilings (<YOUR-UNIQUE-NETID>)'' to participate in the HOWTOs described in the next few week's worth of lab meetings below. We are going to have an issue that participants will need upgraded access to the Sage Math Cloud in order to get internet and ''git'' working for their projects. Alternately, students can download a [[https://github.com/maxieds/WXMLTilingsHOWTO/archive/master.zip|zip file]] of the ''git'' repository, upload it to their cloud accound, and then unzip it by running ''unzip master.zip'' from a cloud terminal.
+We should do this step the first week as a group in a computer lab with a projector depending on how many people want to participate. Each individual will need their own account on [SageMathCloud](https://cloud.sagemath.com/) and to create a new project called ``WXML Tilings (<YOUR-UNIQUE-NETID>)`` to participate in the HOWTOs described in the next few week's worth of lab meetings below. We are going to have an issue that participants will need upgraded access to the Sage Math Cloud in order to get internet and ``git`` working for their projects. Alternately, students can download a [zip file](https://github.com/maxieds/WXMLTilingsHOWTO/archive/master.zip) of the ``git`` repository, upload it to their cloud account, and then unzip it by running ``unzip master.zip`` from a cloud terminal.
 
 Depending on how many people are going to be participating in the project, it is fine for you to break into small groups to work on each week's HOWTO programming assignment. The important thing is that every member of the group learns enough through working on the assignments so that you will be able to implement a tiling of your own during the last week of the project this quarter. If there is any credit given for the course / project this will be the week that counts, so make sure every group member participates in the assignment and that you try your hardest to solve each week's problem before consulting the provided solutions. Remember that these HOWTOs are supposed to be a learning experience to get you familiar with using Sage and programming in Python with exercises focusing on geometry with tilings, not strict-deadline programming assignments in a usual course on the subject.
 
 ## Importing the WXML Tilings Source Code
 
-Open up a new terminal in your project on the Sage Math Cloud and then type the following command: ''git clone https://github.com/maxieds/WXMLTilingsHOWTO.git'' followed by ''cd WXMLTilingsHOWTO''. This puts you in the working directory where we have just imported the WXML tilings source code repository with ''git''. There should now be many Python source files when you type the ''ls -lha'' command at the terminal. You can also browse the Python source files on the web from the repository page [[https://github.com/maxieds/WXMLTilingsHOWTO.git|https://github.com/maxieds/WXMLTilingsHOWTO.git]]. Make sure the working ''WXMLTilingsHOWTO'' (''WXMLTilingsHOWTO'') directory contains the ''output'' and ''pdfs'' subdirectories by typing ''mkdir output pdfs'' or you will receive errors later. We encourage you to edit the source files for each of the HOWTO's in an external text editor outside the cloud such as ''gvim'' (on Windows or Linux) or ''gedit'' (on Linux) and then re-upload your work when you are ready to test it. 
+Open up a new terminal in your project on the Sage Math Cloud and then type the following command: ``git clone https://github.com/maxieds/WXMLTilingsHOWTO.git`` followed by ``cd WXMLTilingsHOWTO``. This puts you in the working directory where we have just imported the WXML tilings source code repository with ``git``. There should now be many Python source files when you type the ``ls -lha`` command at the terminal. You can also browse the Python source files on the web from the repository page [https://github.com/maxieds/WXMLTilingsHOWTO.git](https://github.com/maxieds/WXMLTilingsHOWTO.git). Make sure the working ``WXMLTilingsHOWTO`` directory contains the ``output`` and ``pdfs`` subdirectories by typing ``mkdir -p output pdfs`` or you will receive errors later. We encourage you to edit the source files for each of the HOWTOs in an external text editor outside the cloud such as ``gvim`` (on Windows or Linux) or ``gedit`` (on Linux) and then re-upload your work when you are ready to test it. 
 
 ## Review Python Programming References
 
-  - The [[http://www.math.washington.edu/wxml/tilings/files/tilings-source.tar.gz|source code]] on the WXML tilings website is probably the best reference for the new practice tilings we will be implementing over the next few weeks below. You can browse the individual source files on the repository page [[https://github.com/maxieds/WXMLTilingsHOWTO.git|https://github.com/maxieds/WXMLTilingsHOWTO.git]].
-  - [[https://docs.python.org/2/reference/|Python 2 Reference]] for Python syntax and the [[https://docs.python.org/3/tutorial/|Python 3 Tutorial]].
-  - Important notes on [[https://en.wikipedia.org/wiki/Programming_style|programming style]] and a good style [[https://www.python.org/dev/peps/pep-0008/|reference]] specific to coding in Python. One of the hardest things to get right when programming in a new language is to have consistent and readable style in the code you write. 
-  - Python cheat sheets: Make sure to review the quick references [[http://www.cogsci.rpi.edu/~destem/igd/python_cheat_sheet.pdf|here]] and [[http://www.astro.up.pt/~sousasag/Python_For_Astronomers/Python_qr.pdf|here]] before the next warm-up assignment.
+  - The [source code](http://www.math.washington.edu/wxml/tilings/files/tilings-source.tar.gz) on the WXML tilings website is probably the best reference for the new practice tilings we will be implementing over the next few weeks below. You can browse the individual source files on the repository page [https://github.com/maxieds/WXMLTilingsHOWTO.git](https://github.com/maxieds/WXMLTilingsHOWTO.git).
+  - [Python 2 Reference](https://docs.python.org/2/reference/) for Python syntax and the [Python 3 Tutorial](https://docs.python.org/3/tutorial/).
+  - Important notes on [programming style](https://en.wikipedia.org/wiki/Programming_style) and a good style [reference](https://www.python.org/dev/peps/pep-0008/) specific to coding in Python. One of the hardest things to get right when programming in a new language is to have consistent and readable style in the code you write. 
+  - Python cheat sheets: Make sure to review the quick references [here](http://www.cogsci.rpi.edu/~destem/igd/python_cheat_sheet.pdf) and [here](http://www.astro.up.pt/~sousasag/Python_For_Astronomers/Python_qr.pdf) before the next warm-up assignment.
   - If all else fails, you can try Google and Stack Overflow for answers to your Python hang-ups. However, it is worth noting that just copy-pasting a solution from the web without understanding its contents kind of defeats the purpose of having you work through these programming tutorials to learn Python programming first hand. 
 
 ## Introduction to Python Warm-Up Assignment
 
-We are going to do a quick warm-up assignment together to introduce new users to, and remind those with some experience of, the fundamentals of Python. Most of the assignments in the next few weeks will not require all of this machinery, but you are going to need to have a working familiarity with Python variables, assignments, and other basic syntax. Make sure you have reviewed the two brief cheat sheets linked [[http://www.cogsci.rpi.edu/~destem/igd/python_cheat_sheet.pdf|here]] and [[http://www.astro.up.pt/~sousasag/Python_For_Astronomers/Python_qr.pdf|here]] before we get started.
+We are going to do a quick warm-up assignment together to introduce new users to, and remind those with some experience of, the fundamentals of Python. Most of the assignments in the next few weeks will not require all of this machinery, but you are going to need to have a working familiarity with Python variables, assignments, and other basic syntax. Make sure you have reviewed the two brief cheat sheets linked [here](http://www.cogsci.rpi.edu/~destem/igd/python_cheat_sheet.pdf) and [here](http://www.astro.up.pt/~sousasag/Python_For_Astronomers/Python_qr.pdf) before we get started.
 
-**The Assignment: ** Create a new file ''WXMLTilingsHOWTO/warmup-assignment/myfibonacci.sage'' which does the following:
-  - Defines a new non-recursive function ''Fibonacci'' which computes the nth [[https://en.wikipedia.org/wiki/Fibonacci_number|Fibonacci number]] using a loop with an array every time the function is called.
-  - Print out the first few Fibonacci numbers, ''Fibonacci(n)'', for ''0 ≤ n ≤  11''.
+**The Assignment:** Create a new file ``WXMLTilingsHOWTO/warmup-assignment/myfibonacci.sage`` which does the following:
+  - Defines a new non-recursive function ``Fibonacci`` which computes the nth [Fibonacci number](https://en.wikipedia.org/wiki/Fibonacci_number) using a loop with an array every time the function is called.
+  - Print out the first few Fibonacci numbers, ``Fibonacci(n)``, for ``0 ≤ n ≤  11``.
   - The designated format for the output of your program is as follows: 
-<code>
+
+```
 The First Fibonacci Numbers:
    >> Fib( 0) = 0
    >> Fib( 1) = 1
@@ -46,43 +47,48 @@ The First Fibonacci Numbers:
    >> Fib( 9) = 34
    >> Fib(10) = 55
    >> Fib(11) = 89
-</code>
-Open up a new terminal on the Sage Math Cloud and type ''cd WXMLTilingsHOWTO/warmup-assignment'' followed by ''sage myfibonacci.sage > myfib.out'' to run your program. To see if your program is correct type ''diff myfib.out fibonacci.out''. If there is no output from the ''diff'' command, you have done the warm-up assignment correctly! Once you have verified that your solution is correct, you can compare it to the provided solution file located in the working directory at ''[[https://github.com/maxieds/WXMLTilingsHOWTO/blob/master/warmup-assignment/fibonacci.sage|fibonacci.sage]]''.
+```
+
+Open up a new terminal on the Sage Math Cloud and type ``cd WXMLTilingsHOWTO/warmup-assignment`` followed by ``sage myfibonacci.sage > myfib.out`` to run your program. To see if your program is correct type ``diff myfib.out fibonacci.out``. If there is no output from the ``diff`` command, you have done the warm-up assignment correctly! Once you have verified that your solution is correct, you can compare it to the provided solution file located in the working directory at [``fibonacci.sage``](https://github.com/maxieds/WXMLTilingsHOWTO/blob/master/warmup-assignment/fibonacci.sage).
 
 # Week 2: Programming HOWTO with the Diamond Triangle Tiling
 
-First, at a terminal on the [[https://cloud.sagemath.com/|Sage Math Cloud]], type ''cd WXMLTilingsHOWTO'' to return to the working directory we setup last week. We are going to be focusing on the ''[[https://github.com/maxieds/WXMLTilingsHOWTO/blob/master/DiamondTriangle.py|DiamondTriangle.py]]'' code this week. I have already implemented the first substitution rule in the function ''to_subtiles(self)'' outlined in the image below to get you started. You can check the output directory after issuing the command ''sage -python tiling_pc_plots.py -t DiamondTriangle -i -n 2'' to view the first substitution image at ''output/DiamondTriangle-N.002-tiling.png''.
+First, at a terminal on [SageMathCloud](https://cloud.sagemath.com/), type ``cd WXMLTilingsHOWTO`` to return to the working directory we setup last week. We are going to be focusing on the [``DiamondTriangle.py``](https://github.com/maxieds/WXMLTilingsHOWTO/blob/master/DiamondTriangle.py) code this week. I have already implemented the first substitution rule in the function ``to_subtiles(self)`` outlined in the image below to get you started. You can check the output directory after issuing the command ``sage -python tiling_pc_plots.py -t DiamondTriangle -i -n 2`` to view the first substitution image at ``output/DiamondTriangle-N.002-tiling.png``.
 
-{{ ::diamond-triangle-rule-with-points.png?nolink |}}
+<p align="center">
+  <img src="https://github.com/maxieds/WXMLTilingsHOWTO/blob/master/wiki-images/diamond-triangle-rule-with-points.png">
+</p>
 
-Recall that the midpoint between two points A and B is given by ½(A + B) and that given a t ∈ [0, 1], a formula for the point t of the straight-line distance between A and B is given by (1-t)•A+t•B. In the diagram, the points ''P1-P19'' then correspond to the following Python variable names in the file: 
-  - **P1**: ''t2AC''
-  - **P2**: ''midptt2''
-  - **P3**: ''t2CB''
-  - **P4**: ''pt1BC''
-  - **P5**: ''mptBC''
-  - **P6**: ''t3CB''
-  - **P7**: ''midptt3''
-  - **P8**: ''t3BA''
-  - **P9**: ''mptAB''
-  - **P10**: ''t1AB''
-  - **P11**: ''midptt1''
-  - **P12**: ''t1AC''
-  - **P13**: ''mptAC''
-  - **P14**: ''pt1AC''
-  - **P15**: ''pt2AC''
-  - **P16**: ''trimidpt''
-  - **P17**: ''pt1AB''
-  - **P18**: ''pt2AB''
-  - **P19**: ''pt2BC''
+Recall that the midpoint between two points A and B is given by ½(A + B) and that given a t ∈ [0, 1], a formula for the point t of the straight-line distance between A and B is given by (1-t)•A+t•B. In the diagram, the points ``P1-P19`` then correspond to the following Python variable names in the file: 
+  - **P1**: ``t2AC``
+  - **P2**: ``midptt2``
+  - **P3**: ``t2CB``
+  - **P4**: ``pt1BC``
+  - **P5**: ``mptBC``
+  - **P6**: ``t3CB``
+  - **P7**: ``midptt3``
+  - **P8**: ``t3BA``
+  - **P9**: ``mptAB``
+  - **P10**: ``t1AB``
+  - **P11**: ``midptt1``
+  - **P12**: ``t1AC``
+  - **P13**: ``mptAC``
+  - **P14**: ``pt1AC``
+  - **P15**: ``pt2AC``
+  - **P16**: ``trimidpt``
+  - **P17**: ``pt1AB``
+  - **P18**: ``pt2AB``
+  - **P19**: ``pt2BC``
 
-This week's HOWTO programming assignment is to finish coding the coordinates starting after the line ''#### !!!! Fill these coordinates in for the HOWTO !!!! ####'' for the second substitution rule in ''[[https://github.com/maxieds/WXMLTilingsHOWTO/blob/master/DiamondTriangle.py|DiamondTriangle.py]]'' illustrated below. 
+This week's HOWTO programming assignment is to finish coding the coordinates starting after the line ``#### !!!! Fill these coordinates in for the HOWTO !!!! ####`` for the second substitution rule in [``DiamondTriangle.py``](https://github.com/maxieds/WXMLTilingsHOWTO/blob/master/DiamondTriangle.py) illustrated below. 
 
-{{ ::diamond-triangle-rule-with-points-v2.png?nolink |}}
+<p align="center">
+  <img src="https://github.com/maxieds/WXMLTilingsHOWTO/blob/master/wiki-images/diamond-triangle-rule-with-points-v2.png">
+</p>
 
-To see if you're on the right track you can issue the command ''sage -python tiling_pc_plots.py -t DiamondTriangle -i -n 3'' and refer to the second substitution image located at ''output/DiamondTriangle-N.003-tiling.png''. Once you are confident you have completed the HOWTO programming assignment, you can compare your code with the solution provided in the source code by running ''vim [[https://github.com/maxieds/WXMLTilingsHOWTO/blob/master/DiamondTriangle-Solution.py|DiamondTriangle-Solution.py]]'' followed by '':x [Enter]'' to exit. 
+To see if you're on the right track you can issue the command ``sage -python tiling_pc_plots.py -t DiamondTriangle -i -n 3`` and refer to the second substitution image located at ``output/DiamondTriangle-N.003-tiling.png``. Once you are confident you have completed the HOWTO programming assignment, you can compare your code with the solution provided in the source code by running ``vim [[https://github.com/maxieds/WXMLTilingsHOWTO/blob/master/DiamondTriangle-Solution.py|DiamondTriangle-Solution.py]]`` followed by ``:x [Enter]`` to exit. 
 
-Finally, to generate the full set of plots in PDF format, run the commands ''chmod +x ./generate-tiling-pdfs.sh'' followed by ''./generate-tiling-pdfs.sh DiamondTriangle 1 4''. When the second command finishes running you can view the plots for pair correlation, angles, angle gaps, slopes, and slope gaps by clicking on the results in the ''pdfs'' folder on the cloud. 
+Finally, to generate the full set of plots in PDF format, run the commands ``chmod +x ./generate-tiling-pdfs.sh`` followed by ``./generate-tiling-pdfs.sh DiamondTriangle 1 4``. When the second command finishes running you can view the plots for pair correlation, angles, angle gaps, slopes, and slope gaps by clicking on the results in the ``pdfs`` folder on the cloud. 
 
 # Week 3: Programming HOWTO with the Tetris Tiling
 
